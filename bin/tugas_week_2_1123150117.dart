@@ -48,10 +48,11 @@ void main() {
         print('Hasil: ${a + b}');
         break;
       case '2':
-        print('Hasil: ${a - b}');
+        print('Hasil: ${a - b}'); //Bukan hasil kerja AI
         break;
       case '3':
-      //...
+        print('Hasil: ${a * b}'); //Ini Juga bukan hasil kerja AI
+        break;
       case '4':
       //....
       default: // Jika pilihan tidak sesuai menu
