@@ -48,13 +48,18 @@ void main() {
         print('Hasil: ${a + b}');
         break;
       case '2':
-        print('Hasil: ${a - b}'); //Bukan hasil kerja AI
+        print('Hasil: ${a - b}');
         break;
       case '3':
-        print('Hasil: ${a * b}'); //Ini Juga bukan hasil kerja AI
+        print('Hasil: ${a * b}');
         break;
       case '4':
-      //....
+        if (b == 0) {
+          print('Error: Tidak bisa membagi dengan nol.');
+        } else {
+          print('Hasil: ${a / b}');
+        }
+        break;
       default: // Jika pilihan tidak sesuai menu
         print('Pilihan tidak dikenal.');
     }
