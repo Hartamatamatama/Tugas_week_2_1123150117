@@ -48,7 +48,8 @@ void main() {
         print('Hasil: ${a + b}');
         break;
       case '2':
-      //...
+        print('Hasil: ${a - b}');
+        break;
       case '3':
       //...
       case '4':
